@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetik — Athos</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Detail Specific Styles */
+        .project-hero {
+            padding-top: 15vh;
+            padding-bottom: var(--spacing-lg);
+        }
+
+        .project-meta-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+            padding-top: var(--spacing-md);
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .meta-label {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .meta-value {
+            font-size: 1rem;
+        }
+
+        .project-description {
+            font-size: clamp(1.2rem, 2vw, 1.8rem);
+            line-height: 1.4;
+            max-width: 40ch;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-sm);
+            margin: var(--spacing-lg) 0;
+        }
+
+        .gallery-item {
+            width: 100%;
+            height: auto;
+            background: #eee;
+        }
+
+        .gallery-full {
+            grid-column: 1 / -1;
+        }
+
+        .next-project {
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+            margin-top: var(--spacing-xl);
+        }
+
+        .next-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .next-title {
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 500;
+        }
+
+        @media(max-width: 768px) {
+            .project-meta-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ATHOS</a>
+            <div class="nav-links">
+                <a href="index.html#work" class="nav-link">Work</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="mailto:hello@athos.com" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Project Header -->
+        <header class="project-hero">
+            <h1 class="hero-title" style="text-align: left; font-size: clamp(3rem, 6vw, 6rem);">Kinetik Identity</h1>
+
+            <div class="project-meta-grid reveal-text-scroll">
+                <div>
+                    <span class="meta-label">Description</span>
+                    <p class="project-description">
+                        A comprehensive brand identity overhaul for Kinetik, a modern fintech platform focusing on
+                        seamless global transactions.
+                    </p>
+                </div>
+                <div>
+                    <span class="meta-label">Year</span>
+                    <span class="meta-value">2024</span>
+                </div>
+                <div>
+                    <span class="meta-label">Role</span>
+                    <span class="meta-value">Art Direction<br>Brand Strategy<br>Web Design</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Media -->
+        <section>
+            <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2400&auto=format&fit=crop"
+                alt="Hero Image" class="gallery-item gallery-full reveal-text-scroll">
+
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop"
+                    class="gallery-item reveal-text-scroll">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200&auto=format&fit=crop"
+                    class="gallery-item reveal-text-scroll">
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2400&auto=format&fit=crop"
+                class="gallery-item gallery-full reveal-text-scroll" style="margin-top: var(--spacing-sm);">
+        </section>
+
+        <!-- Next Project -->
+        <div class="next-project">
+            <p class="next-label">Next Project</p>
+            <a href="project.html">
+                <h2 class="next-title">Oura Web Design</h2>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="container" style="padding-bottom: var(--spacing-md);">
+        <div class="about-footer">
+            <ul class="social-list" style="flex-direction: row; gap: 2rem;">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Twitter/X</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+            <p class="copyright">© 2024 Athos</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
